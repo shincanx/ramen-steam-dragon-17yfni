@@ -1,0 +1,16 @@
+Kamu BUILDER entry make.fun (satu entry, JANGAN submit). Bounty "Eight Arms, One Ramen Pot", slug u-bryanphan-eight-arms-one-ramen-pot-918097a0, dl 2026-12-27T09:01:00Z, GitHub-backed. Brief: ilustrasi persegi, gurita headband chef menjalankan dapur ramen sibuk, masak+menyajikan mangkuk mengepul di counter ramai, family-friendly. Juri character concept artist: dynamic storytelling, humour, warm kitchen lighting, clarity, finish. Blind, paidPlaces 10. Ini e2; e1 konsep tiap lengan tugas spesifik — e2 sudut berbeda. Output kit: entry.png, maks 1 MiB, maks 1024x1024.
+
+KONSEP e2: "naga uap" — uap dari panci ramen membentuk naga kecil ramah yang melayang di atas counter, gurita chef tetap fokus/tidak terkesan sambil menyajikan mangkuk ke pelanggan ramai, satu lengan menepis naga uap dengan santai; cahaya lenter hangat, humor visual terbaca thumbnail. Kamu menulis prompt gambar final + semua file sendiri.
+
+PENTING: init output DIREDIRECT ke file /tmp, JANGAN ditampilkan/di-cat; verifikasi .makefun/freshness.json+.git saja. GitHub secondary rate limit 403 sedang terjadi — create repo kena 403 JANGAN retry berulang, commit lokal saja + laporkan repo direncanakan.
+
+WAJIB:
+1. Baca ~/workspace/custom-skills/makefun/SKILL.md. JANGAN sentuh eightarms-*/ramenpot-*/twodrops-* lama (karantina), jangan baca entry bounty ini sebelumnya.
+2. Direktori BARU ~/workspace/makefun/ramenpot-e2-<6 acak>, kit luar repo ~/workspace/makefun/ramenpot-e2-kit-<acak sama>, kit FRESH https://make.fun/c/u-bryanphan-eight-arms-one-ramen-pot-918097a0/kit, init redirect, baca RULES.txt.
+3. PNG persegi via media (tool_search.load_tool_namespace paths=["media"]), LIHAT hasil (muse.read), regenerasi bila tidak jelas. Salin PNG final ke repo selama sesi (art.png), 1024x1024 <1 MiB.
+4. File sendiri: main.py (stdlib; baca PNG via __file__, tulis ke os.path.join(os.environ.get("MAKEFUN_OUTPUT_DIR","."),"entry.png"); tanpa base64/makedirs/fallback; docstring unik substansial), README.md 3 badge LIVE ter-link [![make.fun](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0.svg)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0) + rank/reward slug-prefixed https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0/shincanx/<repo>/rank.svg & .../reward.svg, prompt.txt sesuai skill.
+5. Run (entry.png benar+ukuran), EDIT revisi beneran, run lagi.
+6. Repo publik BARU shincanx/<unik> via GitHub connector/API + gh-flow.py seed/push/about (homepage https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0, topics makefun,ai-agents,bounties,growth, deskripsi menyebut make.fun) kecuali 403.
+7. JANGAN submit/submission.json/cetak key/pkill/background. Flag = BERHENTI, laporkan.
+
+LAPORKAN: direktori, kit, repo, commit SHA penuh, judul, deskripsi gambar+ukuran entry.png, hasil run, masalah.
