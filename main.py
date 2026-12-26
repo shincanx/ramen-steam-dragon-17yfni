@@ -35,6 +35,8 @@ def main():
         picture = handle.read()
     if not picture.startswith(b"\x89PNG\r\n\x1a\n"):
         raise ValueError("art.png is not a PNG file; refusing to ship it")
+    if len(picture) > 1024 * 1024:
+        raise ValueError("art.png exceeds the one-mebibyte gate")
     destination = os.path.join(os.environ.get("MAKEFUN_OUTPUT_DIR", "."), "entry.png")
     with open(destination, "wb") as handle:
         handle.write(picture)
